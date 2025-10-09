@@ -6,13 +6,15 @@
 
    Breve resumen del objetivo y alcance.
 2. ### Estructura del repositorio
-   ```plaintext
 
    comparativas_erp/
+   
    ├─ Readme.md
+   
    ├─ comparativas_erp.md
+   
    └─ asset/
-3. ### Documento principal: [comparativas ERP](comparativas_erp.md)
+4. ### Documento principal: [comparativas ERP](comparativas_erp.md)
 
 Índice del contenido del fichero comparativas_erp
 
