@@ -6,6 +6,7 @@
 
    Breve resumen del objetivo y alcance.
 2. ### Estructura del repositorio
+   ```plaintext
 
    comparativas_erp/
    ├─ Readme.md
