@@ -74,6 +74,7 @@ Para mi el ERP que más le conviene al caso concreto del gimnasio es Odoo. Con s
 
 ### Fuentes y evidencias
 Para hacer la practica, no solo he usado las paginas y documentos que pondre a continuacion, sino que tambien he consultado un par de IAs para comparar la informacion que me daban, con la encontrada en internet.
+
 -Odoo:
 [Modulos de Odoo](./asset/odoo_modulos.png)
 [Odoo Studio](./asset/odoo_studio.png)
