@@ -16,13 +16,19 @@ Odoo es un sistema ERP de codigo abierto y modular, diseñado para gestionar tod
 Ofrece mas de 30 modulos que cubre areas como inventario, finanzas, marketing, y ventas entre otros.
 
 **Ventajas**:
+
 -Puedes empezar con un solo modulo y escalar segun lo necesites.
+
 -Codigo abierto.
+
 -Interfaz facil de usar.
+
 -Una comunidad muy activa.
 
 **Desventajas**:
+
 -Aunque es intuitivo, la configuracion inicial puede llevar tiempo.
+
 -Migrar entre versiones puede tener problemas tecnicos.
 
 #### -**SAP Business One**:
@@ -31,12 +37,17 @@ SAP Business One es un ERP orientado tanto a nivel tecnico como empresarial.
 Esta diseñado especificamente para pequeñas y medianas empresas, a diferencia de otros produtos SAP mas complejos y caros.
 
 **Ventajas**:
+
 -Muy personalizable.
+
 -Muy completo debido a sus multiples modulos.
+
 -Diseñado para pymes.
 
 **Desventajas**:
+
 -Curva de aprendizaje tecnica mayor.
+
 -La inversion inicial puede ser elevada.
 
 #### -**Microsoft Dynamics 365 Business Central**
@@ -45,12 +56,17 @@ Microsoft Dynamics 365 Business Central es un ERP en la nube para pequeñas y me
 Esta estrechamente conectada con herramientas como Microsoft 365, Teams, Outlook, entre otros.
 
 **Ventajas**:
+
 -Interfaz moderna y facil de usar.
+
 -Buen soporte y comunidad.
+
 -Escalable y flexible.
 
 **Desventajas**:
+
 -Coste elevado para empresas con multiples usuarios.
+
 -Dependencia de partners para implantaciones complejas.
 
 ### Casos en los que elegiría esos ERPs
