@@ -8,13 +8,13 @@ En esta práctica investigaremos y compararemos tres ERPs, para valorar cual se 
 
 ### 2. Estructura del repositorio
 
-comparativas_erp/
+   comparativas_erp/
 
-├─ Readme.md
+   ├─ Readme.md
 
-├─ comparativas_erp.md
+   ├─ comparativas_erp.md
 
-└─ asset/
+   └─ asset/
 
 ### 3. Documento principal: [comparativas ERP](comparativas_erp.md)
 
