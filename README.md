@@ -1,4 +1,4 @@
-# Tarea RA1. Comparativa de ERP actuale
+# Tarea RA1. Comparativa de ERP actuales
 
 ## Índice
 
