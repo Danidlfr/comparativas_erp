@@ -2,21 +2,26 @@
 
 ## Índice
 
-1. ### Descripción de la práctica
+### 1. Descripción de la práctica
 
-   Breve resumen del objetivo y alcance.
-2. ### Estructura del repositorio
+En esta práctica investigaremos y compararemos tres ERPs, para valorar cual se adapta mejor a las necesidades de una pyme como puede ser un gimnasio urbano.
 
-   comparativas_erp/
-   ├─ Readme.md
-   ├─ comparativas_erp.md
-   └─ asset/
-3. ### Documento principal: [comparativas ERP](comparativas_erp.md)
+### 2. Estructura del repositorio
+
+comparativas_erp/
+
+├─ Readme.md
+
+├─ comparativas_erp.md
+
+└─ asset/
+
+### 3. Documento principal: [comparativas ERP](comparativas_erp.md)
 
 Índice del contenido del fichero comparativas_erp
 
 - Análisis  de los ERPs elegidos
-- Casos en los que elegirías esos ERPs
+- Casos en los que elegiría esos ERPs
 - Tabla Comparativa ERPs
 - Conclusiones para el caso concreto(Elección de ERP y porque)
-- Fuentes y evidencias Requisitos de documentación oficial/artículos técnicos y capturas con URL visible.
+- Fuentes y evidencias
