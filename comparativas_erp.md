@@ -76,11 +76,11 @@ Para mi el ERP que más le conviene al caso concreto del gimnasio es Odoo. Con s
 Para hacer la practica, no solo he usado las paginas y documentos que pondre a continuacion, sino que tambien he consultado un par de IAs para comparar la informacion que me daban, con la encontrada en internet.
 
 -Odoo:
-[Modulos de Odoo](./asset/odoo_modulos.png)
-[Odoo Studio](./asset/odoo_studio.png)
+![Modulos de Odoo](./asset/odoo_modulos.png)
+![Odoo Studio](./asset/odoo_studio.png)
 -SAP Business One:
-[Informacion de SAP](./asset/info_SAP.png)
-[Informacion tecnica de SAP](./asset/InformacionTecnica_SAP.png)
+![Informacion de SAP](./asset/info_SAP.png)
+![Informacion tecnica de SAP](./asset/InformacionTecnica_SAP.png)
 -Microsoft Dynamics 365 Business Central:
-[Informacion de Dynamics](./asset/info_dynamics.png)
+![Informacion de Dynamics](./asset/info_dynamics.png)
 [Guia de Dynamics](./asset/business-central-capability-guide-for-publishing.pdf)
